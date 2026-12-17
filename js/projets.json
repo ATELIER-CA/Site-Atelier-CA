@@ -729,5 +729,26 @@
             "chbla202623.jpg",
             "chbla202624.jpg"
         ]
+    },
+    {
+        "id": 33,
+        "title": "RESTRUCTURATION ET EXTENSION EHPAD DE MALEMORT",
+        "type": "MEDICO",
+        "lieu": "Malemort (19)",
+        "calendar": "Concours 2026",
+        "moa": "Ehpad du Pays de Brive",
+        "desc": "L’extension de 59 lits s’inscrit dans le prolongement naturel de l’établissement existant, tout en affirmant une écriture architecturale contemporaine. La fragmentation des volumes et l’association du zinc et de l’enduit confèrent à l’ensemble une échelle domestique et familière.<br><br>\n\nOrganisé en maisonnées, le projet privilégie des unités de vie à taille humaine, propices aux rencontres et au maintien des repères. Chaque chambre, pensée comme un véritable « chez-soi », se prolonge par un balcon privatif ouvert sur le paysage. Les salons, salles à manger et terrasses composent une succession d’espaces, du plus intime au plus collectif.<br><br>\n\nLe paysage constitue le fil conducteur du projet, accompagnant le quotidien des habitants au rythme des saisons. Une promenade thérapeutique en boucle et un espace polyvalent naturellement tempéré prolongent les lieux de vie vers les jardins.\n",
+        "budget": "8 300 000 € HT",
+        "surface": "3 768 m²",
+        "tag": "eem2026",
+        "image": "eem202600.jpg",
+        "photos": [
+            "eem202601.jpg",
+            "eem202602.jpg",
+            "eem202603.jpg",
+            "eem202604.jpg",
+            "eem202605.jpg",
+            "eem202606.jpg"
+        ]
     }
 ]
